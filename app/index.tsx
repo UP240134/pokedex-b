@@ -19,7 +19,7 @@ export default function index() {
 
   return (
     <View>
-      <Text>Edit app/index.tsx to edit this screen</Text>
+      <Text>Haciendo el project</Text>
     </View>
   );
 }
